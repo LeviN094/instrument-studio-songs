@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-26T22:05:00+07:00",
   "songs": [
     {
       "id": "cloud_mai_hoa_tam_long",
       "title": "Mai Hoa Tam Lộng (梅花三弄)",
       "titleEn": "Three Variations of Plum Blossoms (梅花三弄)",
       "titleZh": "梅花三弄 (古风名曲)",
-      "subtitle": "Cổ khúc Á Đông kinh điển • Thanh tao, hợp Đàn Tranh & Piano",
-      "subtitleEn": "Classic Chinese pentatonic piece • Graceful on Guzheng & Piano",
-      "subtitleZh": "中国古代十大名曲 • 清雅飘逸适合古筝与钢琴",
+      "subtitle": "Cổ khúc Á Đông kinh điển • Chủ đề Tam lộng 3 quãng âm",
+      "subtitleEn": "Classic Chinese pentatonic piece • Three-register plum theme",
+      "subtitleZh": "中国古代十大名曲 • 三叠主题清雅飘逸",
       "category": "Huyền thoại",
       "difficulty": "Vừa",
-      "bpm": 84,
+      "bpm": 82,
       "beatsPerBar": 4,
       "primaryInstrument": 0,
       "preferGuzheng": true,
       "needsDiatonic": false,
       "recommendedVnScaleId": 4,
       "recommendedGzScaleId": 7,
-      "tab": ">>Mở_đầu 5:1 6:1 1':2 | 2':1 1':1 6:2 | 5:1.5 3/2 2:1 3:1 | 5:3 0:1 | >>Chủ_đề 1':1 2':1 3':1.5 2'/2 | 1':1 6:1 5:2 | 6:1 1':1 6:1 5:1 | 3:1.5 2/2 1:2 | >>Biến_tấu 3:1 5:1 6:1 1':1 | 2':1.5 3'/2 2':1 1':1 | 6:1 5:1 3:1 2:1 | 1:3 0:1",
-      "chords": "C | Am | Em | G | C | Am | F | C | F | G | Em | C"
+      "tab": ">>Lần_1 5/2 3/2 5:1 6:2 | 1':1 6/2 5/2 5:2 | 3:1 5:1 6:1 5:1 | 3:1.5 2/2 1:2 | >>Lần_2 5'/2 3'/2 5':1 6':2 | 5':1 3'/2 2'/2 1':2 | 6:1 1':1 2':1 1':1 | 6:1.5 5/2 5:2 | >>Lần_3 5/2 3/2 5:1 6:1 1':1 | 6:1.5 5/2 3:1 2:1 | 1:2 2:1 3:1 | 1:3 0:1",
+      "chords": "C | Am | F | C | C | Am | F | G | C | Em | G | C"
     },
     {
       "id": "cloud_ly_ngua_o",
       "title": "Lý Ngựa Ô",
       "titleEn": "Black Horse Folk Song (Lý Ngựa Ô)",
       "titleZh": "黑马调 (越南南部民歌)",
-      "subtitle": "Dân ca Nam Bộ rộn ràng • Cực hợp Đàn Tranh & beat Remix",
-      "subtitleEn": "Lively Southern Vietnamese folk tune • Fun with Remix beat",
-      "subtitleZh": "欢快越南南部民歌 • 搭配古筝或 Remix 伴奏超带感",
+      "subtitle": "Dân ca Nam Bộ rộn ràng • Khớp con ngựa ngựa ô",
+      "subtitleEn": "Lively Southern Vietnamese folk classic • Authentic melody",
+      "subtitleZh": "欢快越南南部民歌 • 经典原版旋律",
       "category": "Huyền thoại",
       "difficulty": "Dễ",
-      "bpm": 108,
+      "bpm": 104,
       "beatsPerBar": 4,
       "primaryInstrument": 0,
       "preferGuzheng": false,
-      "needsDiatonic": false,
-      "recommendedVnScaleId": 1,
-      "recommendedGzScaleId": 7,
-      "tab": ">>Khổ_1 5:1 5/2 6/2 1':1 6:1 | 5:1 3/2 5/2 6:2 | 1':1 6/2 5/2 3:1 2:1 | 1:2 2:2 | >>Điệp_khúc 3:1 5:1 6:1 1':1 | 2':1.5 1'/2 6:1 5:1 | 3:1 5/2 6/2 5:1 3:1 | 2:1 1:1 1:2",
-      "chords": "C | Am | F | G | C | F | G | C"
+      "needsDiatonic": true,
+      "recommendedVnScaleId": 9,
+      "recommendedGzScaleId": 10,
+      "tab": ">>Khổ_1 E5:1 D5:1 C5:1 G4:1 | A4/2 C5/2 D5:2 0:1 | E5:1 D5:1 C5:1 G4:1 | A4/2 C5/2 D5:2 0:1 | A4/2 C5/2 D5:1 E5:1 G5:1 | E5:1 G5:1 A5/2 C5/2 D5:1 | E5/2 D5/2 C5/2 E5/2 D5:2 | >>Điệp_khúc D4:1 A4:1 D5/2 C5/2 A4:1 | G4:1 D4:1 A4:1 G4:1 | D4:2 A4:1 G4:1 | F4:1 C4:1 G4:2",
+      "chords": "C | G | C | G | Am | C | G | Dm | G | Dm | F"
     },
     {
       "id": "cloud_danny_boy",
@@ -52,15 +52,15 @@
       "subtitleZh": "经典爱尔兰抒情民谣 • 钢琴与吉他演奏极其动人",
       "category": "Thư giãn",
       "difficulty": "Vừa",
-      "bpm": 74,
+      "bpm": 72,
       "beatsPerBar": 4,
       "primaryInstrument": 3,
       "preferGuzheng": false,
       "needsDiatonic": true,
       "recommendedVnScaleId": 9,
       "recommendedGzScaleId": 10,
-      "tab": ">>Khổ_1 B4:1 C5:1 D5:1.5 C5/2 | E5:1 D5:1 C5:1 A4:1 | G4:3 0:1 | E4:1 G4:1 C5:1 D5:1 | E5:1.5 F5/2 E5:1 D5:1 | C5:2 A4:2 | >>Điệp_khúc G5:1 G5:1 F5:1 E5:1 | D5:1.5 C5/2 A4:2 | G4:1 C5:1 E5:1 D5:1 | C5:3 0:1",
-      "chords": "G | C | C | C | F | Am | G | F | G | C"
+      "tab": ">>Khổ_1 B3:1 C4:1 D4:1 | E4:1.5 D4/2 E4:1 A4:1 | G4:1 E4:1 D4:1 C4:1 | A3:3 0:1 | C4:1 E4:1 F4:1 | G4:1.5 A4/2 G4:1 E4:1 | C4:1 E4:1 D4:2 | >>Điệp_khúc G4:1 A4:1 B4:1 | C5:1.5 B4/2 B4:1 A4:1 | G4:1 E4:1 D4:1 C4:1 | A3:3 0:1 | C4:1 D4:1 E4:1 | G4:1.5 E4/2 D4:1 C4:1 | C4:3 0:1",
+      "chords": "G | C | F | Am | C | G | Dm | G | C | F | Am | C | G | C"
     },
     {
       "id": "cloud_la_cucaracha",
@@ -79,7 +79,7 @@
       "needsDiatonic": true,
       "recommendedVnScaleId": 9,
       "recommendedGzScaleId": 10,
-      "tab": ">>Chủ_đề C4/2 C4/2 C4/2 F4:1.5 A4:1 | C4/2 C4/2 C4/2 F4:1.5 A4:1 | F4:1 F4/2 E4/2 E4/2 D4/2 D4/2 | C4:3 0:1 | >>Điệp_khúc C4/2 C4/2 C4/2 E4:1.5 G4:1 | C4/2 C4/2 C4/2 E4:1.5 G4:1 | C5/2 D5/2 C5/2 B4/2 A4/2 G4/2 | F4:3 0:1",
+      "tab": ">>Chủ_đề C4/2 C4/2 C4/2 F4:1.5 A4:1 | C4/2 C4/2 C4/2 F4:1.5 A4:1 | F4:1 F4/2 E4/2 E4/2 D4/2 D4/2 | C4:3 0:1 | >>Điệp_khúc C4/2 C4/2 C4/2 E4:1.5 G4:1 | C4/2 C4/2 C4/2 E4:1.5 G4:1 | C5/2 D5/2 C5/2 A#4/2 A4/2 G4/2 | F4:3 0:1",
       "chords": "F | F | C | C | C | C | G | F"
     }
   ]
